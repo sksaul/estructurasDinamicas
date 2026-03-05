@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "estrucDinamicas/1.0.0": {
+        "runtime": {
+          "estrucDinamicas.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "estrucDinamicas/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

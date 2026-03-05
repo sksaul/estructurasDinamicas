@@ -1,0 +1,14 @@
+C:\Users\Saulz06\Desktop\QuintoSemestre\PrograIII\estrucuturDinamica\estrucDinamicas\estrucDinamicas\bin\Debug\net10.0\estrucDinamicas.exe
+C:\Users\Saulz06\Desktop\QuintoSemestre\PrograIII\estrucuturDinamica\estrucDinamicas\estrucDinamicas\bin\Debug\net10.0\estrucDinamicas.deps.json
+C:\Users\Saulz06\Desktop\QuintoSemestre\PrograIII\estrucuturDinamica\estrucDinamicas\estrucDinamicas\bin\Debug\net10.0\estrucDinamicas.runtimeconfig.json
+C:\Users\Saulz06\Desktop\QuintoSemestre\PrograIII\estrucuturDinamica\estrucDinamicas\estrucDinamicas\bin\Debug\net10.0\estrucDinamicas.dll
+C:\Users\Saulz06\Desktop\QuintoSemestre\PrograIII\estrucuturDinamica\estrucDinamicas\estrucDinamicas\bin\Debug\net10.0\estrucDinamicas.pdb
+C:\Users\Saulz06\Desktop\QuintoSemestre\PrograIII\estrucuturDinamica\estrucDinamicas\estrucDinamicas\obj\Debug\net10.0\estrucDinamicas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Saulz06\Desktop\QuintoSemestre\PrograIII\estrucuturDinamica\estrucDinamicas\estrucDinamicas\obj\Debug\net10.0\estrucDinamicas.AssemblyInfoInputs.cache
+C:\Users\Saulz06\Desktop\QuintoSemestre\PrograIII\estrucuturDinamica\estrucDinamicas\estrucDinamicas\obj\Debug\net10.0\estrucDinamicas.AssemblyInfo.cs
+C:\Users\Saulz06\Desktop\QuintoSemestre\PrograIII\estrucuturDinamica\estrucDinamicas\estrucDinamicas\obj\Debug\net10.0\estrucDinamicas.csproj.CoreCompileInputs.cache
+C:\Users\Saulz06\Desktop\QuintoSemestre\PrograIII\estrucuturDinamica\estrucDinamicas\estrucDinamicas\obj\Debug\net10.0\estrucDinamicas.dll
+C:\Users\Saulz06\Desktop\QuintoSemestre\PrograIII\estrucuturDinamica\estrucDinamicas\estrucDinamicas\obj\Debug\net10.0\refint\estrucDinamicas.dll
+C:\Users\Saulz06\Desktop\QuintoSemestre\PrograIII\estrucuturDinamica\estrucDinamicas\estrucDinamicas\obj\Debug\net10.0\estrucDinamicas.pdb
+C:\Users\Saulz06\Desktop\QuintoSemestre\PrograIII\estrucuturDinamica\estrucDinamicas\estrucDinamicas\obj\Debug\net10.0\estrucDinamicas.genruntimeconfig.cache
+C:\Users\Saulz06\Desktop\QuintoSemestre\PrograIII\estrucuturDinamica\estrucDinamicas\estrucDinamicas\obj\Debug\net10.0\ref\estrucDinamicas.dll
